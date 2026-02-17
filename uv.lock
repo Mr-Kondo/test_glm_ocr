@@ -2456,6 +2456,7 @@ dependencies = [
     { name = "huggingface-hub" },
     { name = "mlx-vlm" },
     { name = "torchvision" },
+    { name = "transformers" },
 ]
 
 [package.metadata]
@@ -2464,6 +2465,7 @@ requires-dist = [
     { name = "huggingface-hub", specifier = ">=1.4.1" },
     { name = "mlx-vlm", specifier = ">=0.3.12" },
     { name = "torchvision", specifier = ">=0.25.0" },
+    { name = "transformers", specifier = ">=5.2.0" },
 ]
 
 [[package]]
